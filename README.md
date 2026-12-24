@@ -132,3 +132,41 @@ GPL-2.0-or-later. See [LICENSE](LICENSE).
 Developed by [Jim Walker, The Hack Repair Guy](https://hackrepair.com/).
 
 Repository: [hackrepair/wp-plugin-modernization](https://github.com/hackrepair/wp-plugin-modernization)
+
+## Sponsors
+
+**WP Plugin Modernization** is free because two companies keep the lights on.
+
+<table>
+  <tr>
+    <td width="200" align="center" valign="middle">
+      <a href="https://tvcnet.com/"><img alt="TVCNet" src=".github/sponsors/tvcnet.png" width="180"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://tvcnet.com/"><b>TVCNet</b></a>: <b>Where your website lives.</b> One of the highest-rated WordPress and cPanel web hosting companies in North America since 1997.<br>
+      “Human Support for Human Professionals”<br><br>
+      <b>Why TVCNet?</b><br>
+      cPanel hosting with LiteSpeed<br>
+      WordPress experts<br>
+      Free website migration and backup restoration<br>
+      24/7 support<br><br>
+      🛠️ Modernize the plugin. Then ask a human about the hosting.<br><br>
+      <a href="https://tvcnet.com/"><b>Visit TVCNet →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="200" align="center" valign="middle">
+      <a href="https://hackrepair.com/"><img alt="HackRepair.com" src=".github/sponsors/hackrepair.png" width="180"></a>
+    </td>
+    <td valign="middle">
+      <a href="https://hackrepair.com/"><b>HackRepair.com</b></a>: <b>Who you call when it gets hacked.</b> WordPress hack repair and malware removal by Jim Walker, The Hack Repair Guy.<br><br>
+      <b>Why HackRepair.com?</b><br>
+      Most sites fixed in 2 hours<br>
+      Flat-fee pricing<br>
+      WordPress and plugin upgrades included<br>
+      A real person in San Diego<br><br>
+      🚨 Found something in a plugin that should not be there? Call for a <b>free website security review</b>: <b>(619) 479-6637</b><br><br>
+      <a href="https://hackrepair.com/"><b>Visit HackRepair.com →</b></a>
+    </td>
+  </tr>
+</table>
